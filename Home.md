@@ -7,6 +7,6 @@ Run locally
 git clone git@github.com:fistralpro/fistralpro_com.git
 cd fistralpro_com
 docker-compose up -d
-'''
+```
 
 You should find the page running on localhost:80
